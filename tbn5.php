@@ -3,11 +3,11 @@ session_start();
 date_default_timezone_set('Asia/Colombo');
 
 // --- First database connection (GTDBSLTL) ---
-$serverName = "192.168.5.253";
+$serverName = "";
 $connectionOptions = [
-    "Database" => "GTDBSLTL",
-    "Uid" => "sa",
-    "PWD" => "abcd@abcd",
+    "Database" => "",
+    "Uid" => "",
+    "PWD" => "",
     "CharacterSet" => "UTF-8"
 ];
 $conn = sqlsrv_connect($serverName, $connectionOptions);
